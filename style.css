@@ -1,4 +1,3 @@
-
 * {
     margin: 0%;
     padding: 0%;
@@ -6,7 +5,7 @@
 }
 
 body {
-    
+
     font-family: 'Roboto Serif', serif !important;
 }
 
@@ -14,7 +13,7 @@ body {
     background: #fff;
     border: 1px solid #eee;
     border-radius: 25px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
     transition: transform 0.3s ease;
 }
 
@@ -33,7 +32,7 @@ body {
     color: white;
     font-size: 24px;
     margin-top: -50px;
-    border: 5px solid #f8f9fa; 
+    border: 5px solid #f8f9fa;
 }
 
 @media (min-width: 768px) {
@@ -45,7 +44,94 @@ body {
         font-size: 24px;
         color: #ddd;
     }
+
     .col-md-3:last-child .process-card::after {
         content: "";
     }
+}
+
+.mission-text {
+    color: #5eead4;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.main-heading {
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.sub-text {
+    color: #a1a1aa;
+    font-size: 0.95rem;
+    margin-bottom: 30px;
+}
+
+.feature-list {
+    font-size: 0.85rem;
+    color: #d4d4d8;
+}
+
+.feature-item {
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.dot {
+    height: 8px;
+    width: 8px;
+    background-color: #5eead4;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 10px;
+}
+
+/* Images and Stats Styling */
+.image-container {
+    position: relative;
+}
+
+.main-img {
+    border-radius: 20px;
+    width: 100%;
+    max-width: 350px;
+}
+
+.secondary-img {
+    border-radius: 10px;
+    border: 2px solid #3b82f6;
+    width: 220px;
+    margin-top: -100px;
+    margin-left: auto;
+}
+
+.team-badge {
+    position: absolute;
+    top: 20%;
+    right: -20px;
+    background: white;
+    color: black;
+    padding: 10px;
+    border-radius: 15px;
+    font-size: 0.7rem;
+    font-weight: bold;
+}
+
+.stat-box {
+    border-left: 1px solid #333;
+    padding-left: 20px;
+    margin-top: 20px;
+}
+
+.stat-number {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.stat-label {
+    font-size: 0.75rem;
+    color: #a1a1aa;
 }
